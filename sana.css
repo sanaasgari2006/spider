@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: red;
+    font-family: Arial, sans-serif;
+}
+
+
+
+header {
+    display: flex;
+ justify-content: space-between;
+  align-items: center;
+  padding: 30px 70px;
+   border-bottom: 1px solid #333;
+}
+
+header h1 {
+    color: rgb(255, 255, 255);
+    font-size: 32px;
+    cursor: pointer;
+     
+}
+
+header h1{
+    transition: 0.4 ease;
+}
+
+header h1:hover{
+transform: scale(1.2);
+color:red;
+transition: all 0.5s;
+}
+
+.redspider{
+    width: 100px;
+    margin-left: 250px;
+}
+
+
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+
+
+
+nav a:hover {
+  color:red;
+}
+
+
+
+
+
+
+main {
+    text-align: center;
+    padding: 150px 20px;
+}
+
+
+main h2 {
+    font-size: 55px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+
+main p{
+    margin-top: 50px;
+    font-size: 25px;
+    letter-spacing: 5px;
+    margin-bottom: 35px;
+    color: #aaa ;
+    
+
+}
+
+
+.but1{
+    margin-top: 50px;
+   padding: 20px 30px;
+   border: 2px solid red;
+   background: transparent;
+   font-size: 20px;
+   color:red;
+   
+   cursor: pointer;
+
+}
+.but1:hover{
+    box-shadow: 
+    5px red;
+   color: black;
+   background-color:red;
+   transition: all 0.3s;
+}
+
+
+
+.spider{
+    width: 100%;
+    margin-top: 100px;
+}
+
+
+.tar{
+    width: 100%;
+    margin-top: 100px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+}
+
+
+
+
+
+@keyframes fadein{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main{
+    animation: fadein 1.2s ease-out forwards;
+}
+
+
+
+
+
+
+
+
+@media (max-width:600px){
+    main h2{
+        font-size: 25px;
+    }
+    nav{
+        color: #c9a45c;
+    }
+    header{
+        padding: 15px ;
+    }
+    header{
+        gap: 20px;
+    }
+}
